@@ -6,3 +6,8 @@ def success_streak(codes: list[int]) -> int:
             break
         count += 1
     return count
+
+
+def all_succeeded(codes: list[int]) -> bool:
+    """Check for a nonempty run of only successes."""
+    return bool(codes) and success_streak(codes) == len(codes)
